@@ -1,0 +1,14 @@
+# Executables
+baseline
+optimized_ca
+
+# Object files
+*.o
+
+# Editor backup files
+*~
+*.swp
+*.swo
+
+# Large data files - store separately or use Git LFS
+data/*.dat
